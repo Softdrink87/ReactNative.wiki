@@ -6,7 +6,7 @@ Now I got the wiki for this tutorial.
 
 We gonna make a fantastic (maybe?) to-do lists with React Native (we call RN now)
 
-Before getting start, you can copy this repo via enter this command
+Before getting start, you can copy this repo via entering this command
 
 git clone https://github.com/Softdrink87/ReactNative.git
 
